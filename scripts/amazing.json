@@ -51,30 +51,6 @@
     },
     {
       "_id": 5,
-      "image": "./assets/Costume_Party.jpg",
-      "name": "Comicon",
-      "date": "2022-02-12",
-      "description": "For comic lovers, all your favourite characters gathered in one place.",
-      "category": "Party",
-      "place": "Room C",
-      "capacity": 120000,
-      "assistance": 110000,
-      "price": 54
-    },
-    {
-      "_id": 6,
-      "image": "./assets/Costume_Party.jpg",
-      "name": "Halloween Night",
-      "date": "2023-10-31",
-      "description": "Come with your scariest costume and win incredible prizes.",
-      "category": "Party",
-      "place": "Room C",
-      "capacity": 12000,
-      "estimate": 9000,
-      "price": 12
-    },
-    {
-      "_id": 7,
       "image": "./assets/Music_Concert.jpg",
       "name": "Metallica in concert",
       "date": "2023-01-22",
@@ -86,7 +62,7 @@
       "price": 150
     },
     {
-      "_id": 8,
+      "_id": 6,
       "image": "./assets/Music_Concert.jpg",
       "name": "Electronic Fest",
       "date": "2023-06-22",
@@ -98,7 +74,7 @@
       "price": 250
     },
     {
-      "_id": 9,
+      "_id": 7,
       "image": "./assets/Marathon.jpg",
       "name": "10K for life",
       "date": "2022-03-01",
@@ -110,7 +86,7 @@
       "price": 3
     },
     {
-      "_id": 10,
+      "_id": 8,
       "image": "./assets/Marathon.jpg",
       "name": "15K NY",
       "date": "2023-09-01",
@@ -122,7 +98,19 @@
       "price": 3
     },
     {
-      "_id": 11,
+      "_id": 9,
+      "image": "./assets/Books.jpg",
+      "name": "Just for your kitchen",
+      "date": "2022-11-09",
+      "description": "If you're a gastronomy lover come get the cookbook that best suits your taste and your family's.",
+      "category": "Books",
+      "place": "Room D6",
+      "capacity": 130000,
+      "assistance": 90000,
+      "price": 100
+    },
+    {
+      "_id": 10,
       "image": "./assets/Books.jpg",
       "name": "School's book fair",
       "date": "2023-10-15",
@@ -134,19 +122,7 @@
       "price": 1
     },
     {
-      "_id": 12,
-      "image": "./assets/Food_Fair.jpg",
-      "name": "Just for your kitchen",
-      "date": "2022-11-09",
-      "description": "If you're a gastronomy lover come get the cookbook that best suits your taste and your family's.",
-      "category": "Books",
-      "place": "Room D6",
-      "capacity": 130000,
-      "assistance": 90000,
-      "price": 100
-    },
-    {
-      "_id": 13,
+      "_id": 11,
       "image": "./assets/Cinema.jpg",
       "name": "Batman",
       "date": "2022-03-11",
@@ -158,7 +134,7 @@
       "price": 225
     },
     {
-      "_id": 14,
+      "_id": 12,
       "image": "./assets/Cinema.jpg",
       "name": "Avengers",
       "date": "2023-10-15",
@@ -168,6 +144,30 @@
       "capacity": 9000,
       "estimate": 9000,
       "price": 250
+    },
+    {
+      "_id": 13,
+      "image": "./assets/Costume_Party.jpg",
+      "name": "Comicon",
+      "date": "2022-02-12",
+      "description": "For comic lovers, all your favourite characters gathered in one place.",
+      "category": "Party",
+      "place": "Room C",
+      "capacity": 120000,
+      "assistance": 110000,
+      "price": 54
+    },
+    {
+      "_id": 14,
+      "image": "./assets/Costume_Party.jpg",
+      "name": "Halloween Night",
+      "date": "2023-10-31",
+      "description": "Come with your scariest costume and win incredible prizes.",
+      "category": "Party",
+      "place": "Room C",
+      "capacity": 12000,
+      "estimate": 9000,
+      "price": 12
     }
   ]
 }
