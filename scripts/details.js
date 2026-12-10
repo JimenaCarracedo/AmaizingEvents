@@ -1,6 +1,6 @@
 let data=[]
 let events=[]
-let urlApi=("https://mindhub-xj03.onrender.com/api/amazing")
+let urlApi=("./scripts/amazing.json")
 fetch(urlApi)
 .then(response=>response.json())
 .then(data=>{
