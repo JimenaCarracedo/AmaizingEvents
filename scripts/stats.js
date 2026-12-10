@@ -34,66 +34,31 @@ async function traerDatos(){
   }
      
     let capmax=Math.max(...capacidadmaxima);  
-    let porcentajemaximoasistencia=Math.max(...porcentajeasistencia)
-    let porcentajeminimoasistencia=Math.min(...porcentajeasistencia);
-    for(i=0; i<eventospasados.length; i++){
-      if(porcentajeasistencia[i]==porcentajemaximoasistencia){
-        eventopasadomax=(eventospasados[i].name);
-        console.log(i);
+        let capmax = Math.max(...capacidadmaxima);  
+    let porcentajemaximoasistencia = Math.max(...porcentajeasistencia);
+    let porcentajeminimoasistencia = Math.min(...porcentajeasistencia);
+    let eventomasgrande = "";
+
+    for (i = 0; i < eventospasados.length; i++) {
+      if (porcentajeasistencia[i] == porcentajemaximoasistencia) {
+        eventopasadomax = eventospasados[i].name;
       }
-       if(porcentajeasistencia[i]==porcentajeminimoasistencia){
-        eventopasadomin=(eventospasados[i].name);
-        console.log(i);
-      }
-      if(eventospasados[i].capacity==capmax){
-        eventomasgrande=eventospasados[i].name
+      if (porcentajeasistencia[i] == porcentajeminimoasistencia) {
+        eventopasadomin = eventospasados[i].name;
       }
     }
-    
-      console.log("el porcentaje maximo de asistencia es de "+porcentajemaximoasistencia);
-     console.log("la capacidad maxima es de "+capmax);  
-     console.log("la asistencia menor es de "+porcentajeminimoasistencia);
-     const div =document.querySelector("#maxasist")
 
-     div.innerHTML = `<td class="pmaxas">${eventopasadomax}</td>
+    // Buscar el evento de mayor capacidad entre TODOS los eventos (pasados y futuros)
+    for (clave of data.events) {
+      if (clave.capacity == capmax) {
+        eventomasgrande = clave.name;
+      }
+    }
+
+    const div = document.querySelector("#maxasist");
+    div.innerHTML = `<td class="pmaxas">${eventopasadomax}</td>
      <td class="pminas">${eventopasadomin}</td>
-     <td class="capmax">${eventomasgrande}</td>
-     `
-  cpasadas= new Set(categoriaspasadas)
-console.log(cpasadas);
-  
-  foodpasados=eventospasados.filter(evento=>evento.category=="Food")
-  museumpasados=eventospasados.filter(evento=>evento.category=="Museum")
-  concertpasados=eventospasados.filter(evento=>evento.category=="Concert")
-  racepasados=eventospasados.filter(evento=>evento.category=="Race")
-  bookspasados=eventospasados.filter(evento=>evento.category=="Books")
-  cinemapasados=eventospasados.filter(evento=>evento.category=="Cinema")
-  partypasados=eventospasados.filter(evento=>evento.category=="Party")
-  
-  foodfuturos=eventosfuturos.filter(evento=>evento.category=="Food")
-  museumfuturos=eventosfuturos.filter(evento=>evento.category=="Museum")
-  concertfuturos=eventosfuturos.filter(evento=>evento.category=="Concert")
-  racefuturos=eventosfuturos.filter(evento=>evento.category=="Race")
-  booksfuturos=eventosfuturos.filter(evento=>evento.category=="Books")
-  cinemafuturos=eventosfuturos.filter(evento=>evento.category=="Cinema")
-  partyfuturos=eventosfuturos.filter(evento=>evento.category=="Party")
-  
-  function iniciarvalores(){
-    ganancias=0
-    gananciastotales=0
-    asistencia=0
-    asistenciatotal=0
-    cont=0
-  };
-  
-  function calcular(cont){
-    ganancias=+clave.price*clave.assistance
-    gananciastotales=+ganancias+gananciastotales
-    asistencia=(clave.assistance/clave.capacity)*100
-    asistenciatotal=+(asistencia+asistenciatotal)
-    porcentaje=asistenciatotal/cont
-  };
-  function calcular1(cont){
+     <td class="capmax">${eventomasgrande}</td>`;
     
     ganancias=+clave.price*clave.capacity
     gananciastotales=ganancias+gananciastotales
