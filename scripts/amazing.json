@@ -3,7 +3,7 @@
   "events": [
     {
       "_id": 1,
-      "image": "./assets/Food_Fair.jpg",
+      "image": "./assets/Colectividades.jpg",
       "name": "Collectivities Party",
       "date": "2022-12-12",
       "description": "Enjoy your favourite dishes, from different countries, in a unique event for the whole family.",
@@ -39,7 +39,7 @@
     },
     {
       "_id": 4,
-      "image": "./assets/Museum_Tour.jpg",
+      "image": "./assets/Louvre.jpg",
       "name": "Parisian Museum",
       "date": "2023-11-02",
       "description": "A unique tour in the city of lights, get to know one of the most iconic places.",
@@ -51,7 +51,7 @@
     },
     {
       "_id": 5,
-      "image": "./assets/Music_Concert.jpg",
+      "image": "./assets/Metallica.jpg",
       "name": "Metallica in concert",
       "date": "2023-01-22",
       "description": "The only concert of the most emblematic band in the world.",
@@ -99,7 +99,7 @@
     },
     {
       "_id": 9,
-      "image": "./assets/Books.jpg",
+      "image": "./assets/Libros.jpg",
       "name": "Just for your kitchen",
       "date": "2022-11-09",
       "description": "If you're a gastronomy lover come get the cookbook that best suits your taste and your family's.",
@@ -123,7 +123,7 @@
     },
     {
       "_id": 11,
-      "image": "./assets/Cinema.jpg",
+      "image": "./assets/Batman.jpg",
       "name": "Batman",
       "date": "2022-03-11",
       "description": "Come see Batman fight crime in Gotham City.",
@@ -135,7 +135,7 @@
     },
     {
       "_id": 12,
-      "image": "./assets/Cinema.jpg",
+      "image": "./assets/Avengers.jpg",
       "name": "Avengers",
       "date": "2023-10-15",
       "description": "Marvel's Avengers Premier in 3d, the start of an epic saga with your favourite superheroes.",
